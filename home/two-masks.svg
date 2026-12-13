@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#0d0e10" stroke-width="5" stroke-linejoin="miter" stroke-linecap="square" role="img" aria-labelledby="t">
+  <title id="t">Stylised headshot of a bald figure tearing a tragedy mask away, with a neutral mask still on underneath</title>
+  <g stroke="none" transform="rotate(-45 200 200)">
+    <ellipse cx="200" cy="200" rx="338" ry="210" fill="#7fb0ff"/>
+    <ellipse cx="200" cy="200" rx="306" ry="190" fill="#0d0e10"/>
+    <ellipse cx="200" cy="200" rx="274" ry="170" fill="#7fb0ff"/>
+    <ellipse cx="200" cy="200" rx="242" ry="150" fill="#0d0e10"/>
+    <ellipse cx="200" cy="200" rx="210" ry="130" fill="#7fb0ff"/>
+    <ellipse cx="200" cy="200" rx="178" ry="110" fill="#0d0e10"/>
+    <ellipse cx="200" cy="200" rx="146" ry="90" fill="#7fb0ff"/>
+    <ellipse cx="200" cy="200" rx="114" ry="70" fill="#0d0e10"/>
+    <ellipse cx="200" cy="200" rx="82" ry="50" fill="#7fb0ff"/>
+  </g>
+  <polygon fill="#ffffff" points="138,336 140,290 158,276 226,276 244,290 246,336"/>
+  <polygon fill="#c6d6ef" points="162,262 222,262 228,320 192,352 156,320"/>
+  <polygon fill="#9fb6d8" stroke="none" points="160,270 226,270 226,298 160,304"/>
+  <polygon fill="#0d0e10" points="96,404 134,326 150,318 192,350 234,318 250,326 300,404"/>
+  <g fill="none" stroke="#ffffff" stroke-width="2.5">
+    <polyline points="185,356 185,404"/>
+    <polyline points="199,356 199,404"/>
+  </g>
+  <polygon fill="#ffffff" points="154,308 190,350 178,366 146,332"/>
+  <polygon fill="#ffffff" points="230,308 194,350 206,366 238,332"/>
+  <g fill="#0d0e10" stroke="none">
+    <circle cx="172" cy="350" r="3"/>
+    <circle cx="212" cy="350" r="3"/>
+  </g>
+  <polygon fill="#c6d6ef" points="126,204 122,142 138,102 168,80 216,80 246,102 262,142 258,204 230,268 192,292 154,268"/>
+  <polygon fill="#ffffff" stroke="none" points="146,104 174,88 170,98 150,110"/>
+  <polygon fill="#0d0e10" stroke="none" points="158,244 192,264 226,244 232,268 214,288 192,298 170,288 152,268"/>
+  <polygon fill="#ffffff" points="136,134 248,134 254,176 240,188 248,206 222,248 192,274 162,248 136,206 144,188 130,176"/>
+  <g fill="#0d0e10" stroke="none">
+    <polygon points="146,160 184,164 184,171 146,167"/>
+    <polygon points="238,160 200,164 200,171 238,167"/>
+    <polygon points="148,184 184,181 178,191 154,191"/>
+    <polygon points="236,184 200,181 206,191 230,191"/>
+    <polygon points="168,230 216,230 213,236 171,236"/>
+  </g>
+  <polyline fill="none" stroke-width="3" points="193,190 187,214 198,214"/>
+  <polygon fill="#7fb0ff" stroke="none" points="150,200 168,197 152,226"/>
+  <polygon fill="#0d0e10" stroke="none" points="122,152 138,150 136,160 123,162"/>
+  <mask id="behind-mask" maskUnits="userSpaceOnUse" x="-400" y="-400" width="800" height="800">
+    <rect x="-400" y="-400" width="800" height="800" fill="#ffffff"/>
+    <polygon fill="#000000" stroke="#000000" stroke-width="5" points="-60,-72 -20,-66 0,-82 20,-66 60,-72 66,-20 56,-8 62,10 40,52 0,88 -40,52 -62,10 -56,-8 -66,-20"/>
+  </mask>
+  <g transform="translate(286 262) rotate(-22)">
+    <polygon fill="#ffffff" points="-60,-72 -20,-66 0,-82 20,-66 60,-72 66,-20 56,-8 62,10 40,52 0,88 -40,52 -62,10 -56,-8 -66,-20"/>
+    <polygon fill="#cfe0ff" stroke="none" points="4,-74 21,-63 57,-68 62,-20 52,-8 58,10 37,50 4,80"/>
+    <polygon fill="none" points="-60,-72 -20,-66 0,-82 20,-66 60,-72 66,-20 56,-8 62,10 40,52 0,88 -40,52 -62,10 -56,-8 -66,-20"/>
+    <g fill="#0d0e10" stroke="none">
+      <polygon points="-56,-26 -8,-54 -6,-43 -50,-18"/>
+      <polygon points="56,-26 8,-54 6,-43 50,-18"/>
+      <polygon points="-46,-12 -10,-24 -20,4"/>
+      <polygon points="46,-12 10,-24 20,4"/>
+      <polygon points="-30,44 0,18 30,44 0,32"/>
+    </g>
+    <polyline fill="none" stroke-width="4" points="0,-16 -6,14 4,14"/>
+    <polyline fill="none" stroke-width="3" points="-30,10 -38,30 -28,42"/>
+    <polyline fill="none" stroke-width="3" points="30,10 38,30 28,42"/>
+  </g>
+  <g transform="translate(286 262) rotate(-22)">
+    <g stroke="#ffffff" stroke-width="6" fill="#ffffff">
+      <polygon mask="url(#behind-mask)" points="-10,240 -8,104 6,86 30,78 42,108 24,240"/>
+      <polygon points="34,94 -10,62 -18,74 -8,100 10,114 30,118"/>
+      <polygon points="6,100 2,86 42,46 54,50 16,104"/>
+    </g>
+    <g stroke="none" fill="#0d0e10">
+      <polygon mask="url(#behind-mask)" points="-10,240 -8,104 6,86 30,78 42,108 24,240"/>
+      <polygon points="34,94 -10,62 -18,74 -8,100 10,114 30,118"/>
+      <polygon points="6,100 2,86 42,46 54,50 16,104"/>
+    </g>
+  </g>
+</svg>
